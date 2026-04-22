@@ -9,7 +9,7 @@ regex = "1.12.2"
 snafu = "0.8.9"
 utils = { path = "../utils" }
 walkdir = "2.5.0"
-rand = "0.9.2"
+rand = "0.9.3"
 
 [dev-dependencies]
 assert_cmd = "2.1.1"
